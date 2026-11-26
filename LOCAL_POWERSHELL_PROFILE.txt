@@ -1,0 +1,26 @@
+========================================================================
+OPTIONAL: LOCAL POWERSHELL 7 PROFILE SHORTCUTS (ENGLISH & CZECH)
+========================================================================
+To switch voices or immediately stop voice playback from any local 
+PowerShell 7 (pwsh) terminal window:
+
+1. Open PowerShell 7 (pwsh)
+2. Run: notepad $PROFILE
+3. Paste the functions for your language below, save, and restart pwsh.
+
+------------------------------------------------------------------------
+[EN] ENGLISH FUNCTIONS (paste into $PROFILE)
+------------------------------------------------------------------------
+function jenny { Set-Content "$HOME\.gemini\hlas.txt" "en-US-JennyNeural"; "Voice: Jenny" }
+function guy   { Set-Content "$HOME\.gemini\hlas.txt" "en-US-GuyNeural"; "Voice: Guy" }
+function sonia { Set-Content "$HOME\.gemini\hlas.txt" "en-GB-SoniaNeural"; "Voice: Sonia" }
+function sapi  { Set-Content "$HOME\.gemini\hlas.txt" "sapi"; "Voice: Windows SAPI" }
+function stop  { Get-Process pwsh -ErrorAction SilentlyContinue | Where-Object { $_.Id -ne $PID -and $_.CommandLine -match 'cti_odpoved' } | Stop-Process -Force; "Stopped" }
+
+------------------------------------------------------------------------
+[CZ] ČESKÉ FUNKCE (vložte do $PROFILE)
+------------------------------------------------------------------------
+function vlasta  { Set-Content "$HOME\.gemini\hlas.txt" "cs-CZ-VlastaNeural"; "Hlas: Vlasta" }
+function antonin { Set-Content "$HOME\.gemini\hlas.txt" "cs-CZ-AntoninNeural"; "Hlas: Antonin" }
+function jakub   { Set-Content "$HOME\.gemini\hlas.txt" "jakub"; "Hlas: Jakub" }
+function ticho   { Get-Process pwsh -ErrorAction SilentlyContinue | Where-Object { $_.Id -ne $PID -and $_.CommandLine -match 'cti_odpoved' } | Stop-Process -Force; "Ztlumeno" }
