@@ -1,9 +1,17 @@
 ========================================================================
 OPTIONAL: LOCAL POWERSHELL 7 PROFILE SHORTCUTS (ENGLISH & CZECH)
 ========================================================================
-To switch voices or immediately stop voice playback from any local 
-PowerShell 7 (pwsh) terminal window:
+NOTE / POZNÁMKA:
+Once you paste these lines into your PowerShell $PROFILE, you do NOT need 
+any extra commands. Just type the voice name directly into PowerShell 
+(e.g. "jenny", "guy", "sonia", "sapi" or "vlasta", "antonin", "jakub") 
+and it immediately switches the voice and confirms it.
 
+Jakmile tohle vložíte do svého PowerShell $PROFILE, nepotřebujete žádné 
+další příkazy. Stačí do PowerShellu napsat jen samotné jméno hlasu 
+(např. "vlasta", "antonin", "jakub" nebo "jenny") a okamžitě se přepne.
+
+HOW TO INSTALL / JAK NAINSTALOVAT:
 1. Open PowerShell 7 (pwsh)
 2. Run: notepad $PROFILE
 3. Paste the functions for your language below, save, and restart pwsh.
