@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "BeforeAgent": [
+      {
+        "name": "prepni-hlas",
+        "type": "command",
+        "command": "pwsh -NoProfile -ExecutionPolicy Bypass -File \"%USERPROFILE%\\.gemini\\prepni.ps1\""
+      }
+    ],
+    "AfterAgent": [
+      {
+        "name": "cti-hlasem",
+        "type": "command",
+        "command": "pwsh -NoProfile -ExecutionPolicy Bypass -File \"%USERPROFILE%\\.gemini\\cti_odpoved.ps1\""
+      }
+    ]
+  }
+}
